@@ -1,0 +1,554 @@
+============================== 20261125走一條沒被定義的路演講.pdf pages: 22
+
+--- page 1 ---
+OFF THE MAP — A Geo-Person's Career Survival Notes and Crossover Journey.
+走一條沒被定義的路
+地科人的職涯求生筆記
+與跨界冒險之旅
+王禹翔
+2026.11.25
+1 / 22
+
+
+--- page 2 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+我畢業於中正地環，跟你們一樣是個地科人
+一個什麼都碰一點的地科人
+#路徑優化 #空間資訊 #數據治理 #行為分析
+永聯物流開發 (ALP)
+資料科學家／專案副理
+和雲行動服務 (iRent)
+大數據工程師／分析師
+興創知能
+課長／專案經理
+中央氣象署地震測報中心
+助理研究員
+中正地環系／中央太遙中心
+雖然一路走來很不地科，
+但我的每一步都跟過去息息相關。
+2 / 22
+
+
+--- page 3 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+Outline
+今天想聊的四個主題
+軌跡
+1
+所以這是一條什麼樣的路？
+定位
+2
+時不時確認一下手上有什麼？
+導航
+3
+AI 來了，是明燈還是迷霧？
+留痕
+4
+自己就是最好的引路人。
+3 / 22
+
+
+--- page 4 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+① 所以這是一條什麼樣的路？
+一條軌跡三個航點
+學術研究期
+中正地環、太遙中心
+地震中心
+即時資料傳輸
+地表變形分析
+地震前兆研究
+政府專案期
+興創知能
+資訊系統開發
+模型設計應用
+尋找解決方案
+商業應用期
+和雲行動服務
+永聯物流開發
+駕駛行為研究
+商業標籤應用
+配送路線優化
+4 / 22
+
+
+--- page 5 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+① 所以這是一條什麼樣的路？
+產官學問題大不同
+學
+術
+研
+究
+期
+資料如何取得？
+數據可信嗎？
+這個現象怎麼解釋？
+政
+府
+專
+案
+期
+這個案子怎麼交付？
+怎麼驗收？
+符不符合規範？
+商
+業
+應
+用
+期
+這件事能不能省成本？
+增加營收？
+明天就能用嗎？
+三個階段、三種客戶，問問題的方式完全不同。
+5 / 22
+
+
+--- page 6 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+① 所以這是一條什麼樣的路？
+不變的底層，不同的期待
+GPS
+全球定位
+GIS
+地理資訊系統
+RS
+遙測
+學術研究期
+專研地科領域，從資料現地觀測一路處理到分析報告產出。
+講求資料的使用
+政府專案期
+從地球科學延伸到各領域公共工程，搞懂政府專案的生態。
+期待技術要落地
+商業應用期
+比起數據與技術，更在乎眼前的商業課題與落地應用場景。
+得要能轉化應用
+跨領域不是否定過去，而是帶著既有的專業，換個戰場解決問題。
+6 / 22
+
+
+--- page 7 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+① 所以這是一條什麼樣的路？
+走進地科的學術研究
+學術研究：一人多工
+取得資料
+資料前處理
+模型訓練
+模型評估
+決策應用
+研究人員
+學術上往往由一個人，或少少的兩三人，完成每個元件的工作。
+7 / 22
+
+
+--- page 8 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+① 所以這是一條什麼樣的路？
+從地科人變成資料人
+商業應用：同一條流程，拆成更細的分工
+取得資料
+資料前處理
+模型訓練
+模型評估
+決策應用
+專案管理師
+資料科學家
+機器學習工程師
+商業分析師
+資料工程師
+爬蟲工程師
+資料分析師
+資料庫工程師
+系統開發
+資料架構師
+系統架構師
+系統分析師
+軟體工程師
+8 / 22
+
+
+--- page 9 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+① 所以這是一條什麼樣的路？
+關於資料人的日常
+接需求
+洗資料
+看排程
+寫程式
+畫圖表
+在 AI 還沒介入時，大家認為哪個環節最花時間？
+9 / 22
+
+
+--- page 10 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+② 時不時確認一下手上有什麼？
+從修課地圖開始
+地球科學
+地質學
+氣象學
+衛星遙測學
+地震學
+氣候學
+海洋學
+共同核心
+普物普化
+全球環境變遷
+地理資訊系統
+資料處理分析
+基礎生態學
+環境影響評估
+生命科學
+生物化學
+脊椎動物學
+植物生理學
+海洋生物學
+分子生物學
+動物行為學
+好像都會一點？好像不夠專精？夾在地科和生科（環工）之間，以後怎麼辦？
+10 / 22
+
+
+--- page 11 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+② 時不時確認一下手上有什麼？
+找到學科共通點
+地球科學
+地質學
+氣象學
+衛星遙測學
+地震學
+氣候學
+海洋學
+共同核心
+普物普化
+全球環境變遷
+地理資訊系統
+資料處理分析
+基礎生態學
+環境影響評估
+生命科學
+生物化學
+脊椎動物學
+植物生理學
+海洋生物學
+分子生物學
+動物行為學
+時間 vs 空間
+實地觀測
+→
+資料處理
+→
+數據分析
+11 / 22
+
+
+--- page 12 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+② 時不時確認一下手上有什麼？
+梳理優勢成為專家
+一般工程師擅長按照規格開發系統、寫演算法。但經常缺乏對實體世
+界物理規律的理解，與真實時序空間資料的感知。
+當產品需要落地使用、服務需要與人接觸、城市的運作要走向智慧
+化，就會需要看得懂自然現象與時空變化的地科人。
+地科人應該都可以是個
+12 / 22
+
+
+--- page 13 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+② 時不時確認一下手上有什麼？
+選擇比你想的還多
+只要產業能跟實體世界接軌，都會有位置。
+選擇可以很多，但有時候也需要特化特定領域的專業知識。
+測量
+環境
+工程
+顧問
+營建
+航測
+水利
+土木
+水保
+地震
+農業
+林業
+政府
+部門
+能源
+國營
+事業
+防災
+氣象
+交通
+運輸
+永續
+教育
+物流
+資訊
+DAAS
+SAAS
+旅遊
+行銷
+PAAS
+軟體
+服務
+APP
+GIS
+WEB
+13 / 22
+
+
+--- page 14 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+③ AI 來了，是明燈還是迷霧？
+正在改變的工作日常
+常見的主流模型
+大型語言模型不只會聊天，也把觸手伸進各式各樣的工具。
+⋯
+14 / 22
+
+
+--- page 15 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+③ AI 來了，是明燈還是迷霧？
+它讓角色變模糊了
+以前 一個角色、一種職能
+現在 多種工具集於一身
+專案管理師
+前端工程師
+商業分析師
+資料工程師
+資料分析師
+資料科學家
+Notion 管專案
+Figma 做介面
+Gamma 做簡報
+Canva 做設計・簡報
+Claude Code／Codex 寫程式
+一個人、一台電腦，加上足夠的 AI token，就能切換各種角色。
+15 / 22
+
+
+--- page 16 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+③ AI 來了，是明燈還是迷霧？
+從一個人變成一個團隊
+提案發想
+議題研究
+建知識庫
+程式開發
+品質審查
+這個團隊做事很快，但是那些產出真的能用嗎？
+16 / 22
+
+
+--- page 17 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+③ AI 來了，是明燈還是迷霧？
+人人都會犯錯它也不例外
+我給任務
+請 AI 把店舖地址
+拿去轉經緯度
+交出結果
+AI 把地址拿去
+打 API，
+得到經緯度
+發現問題
+把結果畫在地圖，
+發現有店舖
+在同一個地點
+得到答案
+地址品質不好，
+沒有事先提醒
+AI 不知道
+東西能跑 ≠ 產出合理 ≠ 結果正確
+驗收成果需要一點「合不合理」的直覺，這正是地科人骨子裡的優勢。
+17 / 22
+
+
+--- page 18 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+③ AI 來了，是明燈還是迷霧？
+它其實是個放大器
+放大的，是已經存在的東西
+破碎的學習歷程 + AI
+× AI
+盲點
+被放大
+堅厚的學科基礎 + AI
+× AI
+效率
+被提升
+既然放大的是已有的東西，那在學期間能留下什麼就變得比過去更重要。
+18 / 22
+
+
+--- page 19 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+④ 自己就是最好的引路人。
+小心別被牽著鼻子走
+你會資訊焦慮嗎？產出速度變快了、注意力卻破碎了
+提升掌握能力，越了解的議題，越有機會介入。
+留下學習的痕跡，試著保留資訊消化的自主權。
+BEFORE AI
+AFTER AI
+I D E A S
+I D E A S
+B U I L D E R S
+B U I L D E R S
+U S E R S
+U S E R S
+資訊焦慮（Infobesity）
+資訊量與產出速度超過消化能力的狀態；AI 讓內容變多變快，
+注意力反而被稀釋。
+＋
+19 / 22
+
+
+--- page 20 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+④ 自己就是最好的引路人。
+現在開始留下探索的痕跡
+找個議題
+深度對談
+動手實作
+記錄過程
+AI 越來越會產出，但分辨結果「合不合理」的直覺，只能靠親自探索累積。
+20 / 22
+
+
+--- page 21 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+④ 自己就是最好的引路人。
+做什麼都好
+一份簡報
+一篇文章
+一支影片
+一首音樂
+一個網站
+包浩斯數據實驗室
+instagram.com/bauhaus.data.lab
+21 / 22
+
+
+--- page 22 ---
+OFF THE MAP
+A Geo-Person's Career Survival Notes and Crossover Journey.
+軌跡
+定位
+導航
+留痕
+Thank You
+22 / 22
+Slido
+QA 時間
+QA 時間
+匿名提問、按讚
+讓好問題浮上來
+▾
+
+============================== 王禹翔老師演講心得.PDF pages: 1
+
+--- page 1 ---
